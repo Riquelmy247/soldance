@@ -1,0 +1,65 @@
+.header {
+  @apply fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-pink-200/60 shadow-sm;
+}
+
+.inner {
+  @apply max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16;
+}
+
+.logoLink {
+  @apply flex items-center gap-2 shrink-0;
+}
+
+.logoImg {
+  @apply h-10 w-auto object-contain;
+}
+
+.logoText {
+  @apply font-serif text-xl font-semibold text-pink-700;
+}
+
+.navDesktop {
+  @apply hidden md:flex items-center gap-8;
+}
+
+.navLink {
+  @apply text-pink-700 font-medium transition-colors;
+}
+
+.navLink:hover {
+  @apply text-pink-500;
+}
+
+.menuButton {
+  @apply md:hidden p-2 rounded-lg text-pink-700 transition-colors;
+}
+
+.menuButton:hover {
+  @apply bg-pink-100;
+}
+
+.menuIcon {
+  @apply w-6 h-6;
+}
+
+.navMobile {
+  @apply md:hidden absolute top-full left-0 right-0 bg-white border-t border-pink-200/60 shadow-lg;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.navMobileInner {
+  @apply px-4 py-4 flex flex-col gap-2;
+}
+
+.navMobileLink {
+  @apply text-left py-3 px-4 rounded-lg text-pink-700 font-medium transition-colors;
+}
+
+.navMobileLink:hover {
+  @apply bg-pink-50;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

@@ -1,0 +1,42 @@
+.footer {
+  @apply text-pink-100 px-4 sm:px-6;
+  background: linear-gradient(180deg, #831843 0%, #9d174d 50%, #be185d 100%);
+  padding-top: 0.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.wrapper {
+  @apply max-w-6xl mx-auto;
+}
+
+.main {
+  @apply flex flex-col gap-8 pb-8 border-b border-pink-400/30;
+}
+
+.brand {
+  @apply text-center;
+}
+
+.companyName {
+  @apply font-serif text-2xl font-semibold text-white tracking-wide;
+}
+
+.links {
+  @apply flex flex-wrap items-center justify-center gap-6;
+}
+
+.instagramLink {
+  @apply inline-flex items-center gap-2 px-6 py-3 rounded-full border-2 border-pink-200/80 text-pink-100 font-medium transition-all duration-300;
+}
+
+.instagramLink:hover {
+  @apply bg-pink-400/20 text-white border-pink-100;
+}
+
+.instagramIcon {
+  @apply w-5 h-5;
+}
+
+.copyright {
+  @apply pt-6 text-center text-pink-200 text-sm;
+}

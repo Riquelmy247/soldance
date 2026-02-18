@@ -1,0 +1,15 @@
+.section {
+  @apply py-16 sm:py-24 px-4 sm:px-6 scroll-mt-20;
+}
+
+.wrapper {
+  @apply max-w-3xl mx-auto;
+}
+
+.title {
+  @apply font-serif text-3xl sm:text-4xl font-bold text-pink-800 text-center mb-8;
+}
+
+.text {
+  @apply text-center whitespace-pre-line text-gray-700 leading-relaxed;
+}
