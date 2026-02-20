@@ -8,7 +8,7 @@ export const siteData = {
   companyName: "Sol Dance",
 
   // Caminho da logo (troque pela imagem da empresa; deixe em public/ ou use URL)
-  logoPath: "/logo.png",
+  logoPath: "./logo.svg",
 
   // Mensagens e frases do site
   hero: {
@@ -68,6 +68,6 @@ export const siteData = {
 
   // Footer
   footer: {
-    rights: "Desenvolvido por Riquelmy M",
+    rights: "Todos os direitos reservados. Desenvolvido por @riquelmy_2612",
   },
 };
